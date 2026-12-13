@@ -1,0 +1,8 @@
+Place your official CV PDF file in this folder with the exact filename:
+
+    Mushira-Kanuga-CV.pdf
+
+Full expected path:
+    portfolio-website/assets/cv/Mushira-Kanuga-CV.pdf
+
+Once placed here, all "Download CV" buttons on index.html and resume.html will download your PDF directly.
